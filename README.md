@@ -1,5 +1,5 @@
 # Voz Digital — Landing Page
-#vozdigitalit.com
+# vozdigitalit.com
 > Landing estática para GitHub Pages. Single-page, scroll-driven, vanilla stack.
 
 ## Estructura
@@ -29,7 +29,7 @@ vozdigital./
 
 1. Push a `main`.
 2. GitHub Actions ejecuta `static.yml`.
-3. Sitio disponible en `https://vozdigitalit.com.ar`.
+3. Sitio disponible en `https://vozdigitalit.com`.
 
 ## Local dev
 
