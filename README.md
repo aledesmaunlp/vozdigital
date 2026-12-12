@@ -5,7 +5,7 @@
 ## Estructura
 
 ```
-vozdigital/
+vozdigital./
 ├── index.html              ← Single source of truth (markup semántico)
 ├── assets/
 │   ├── css/main.css        ← Estilos vanilla, variables CSS, BEM
